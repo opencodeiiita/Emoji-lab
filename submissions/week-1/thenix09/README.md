@@ -31,6 +31,27 @@ Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---t
 
 
 
+\## Day 4 — Palette \& Glow
+
+
+
+Palette: #FFF3B0, #E9A52B, #FFF8DC, #B87516, #F9D76A
+
+
+
+Light direction: Top-left.
+
+
+
+Highlight: A light cream oval on the top-left gives the face a shiny look.
+
+
+
+Shadow: A soft orange-brown inner shadow with 24px blur adds depth.
+
+
+
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=38-37
 \## Day 6 - Shape Shifters Submission
 
 
