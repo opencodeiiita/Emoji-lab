@@ -10,3 +10,14 @@ Variants: 4 eye variants (Component 1, Component 2, Component 3, Component 4).
 ## Day 9 Figma Link
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=68-224&t=oz7fuZujZ5PxWuOI-1
+
+## Day 11 — Hand Shop
+
+[./day-11/day11.png]
+
+Gesture 1: Dominating... — angry one dominating (pointing finger)
+Gesture 2: Peace... — peace hand with calm happy face
+Gesture 3: Hi Guys... — greeting (hi) hand with happy face
+Gesture 4: Silencing... — silencing (on mouth) hand covering the mouth
+
+Figma Link: https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=ErzgdF9aoxEU2pLC-1
