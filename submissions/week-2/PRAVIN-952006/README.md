@@ -11,9 +11,20 @@ Variants: 4 eye variants (Component 1, Component 2, Component 3, Component 4).
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=68-224&t=oz7fuZujZ5PxWuOI-1
 
+## Day 10 — Mouthful Modularity
+
+![Mouthful Modularity — Day 10](./day-10/day10.png)
+
+Mouths: 4 mouths (happy, sad, shock, no expression)
+Contradiction 1: Angry eyes, Happy mouth... — angry eyes with happy mouth
+Contradiction 2: Sad eyes, No expression mouth... — sad eyes with no expression mouth
+Surprise combo: Angry eyes with shock mouth
+
+Figma Link: https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=ErzgdF9aoxEU2pLC-1
+
 ## Day 11 — Hand Shop
 
-[./day-11/day11.png]
+![Hand Shop — Day 11](./day-11/day11.png)
 
 Gesture 1: Dominating... — angry one dominating (pointing finger)
 Gesture 2: Peace... — peace hand with calm happy face
