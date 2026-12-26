@@ -31,3 +31,13 @@ Sad: 3 marks, the same two dots with the curve flipped. The mouth does the most 
 Meh (optional): 3 marks, two dots and a straight line. With no curve at all, there's nothing to read as happy or sad.
 
 Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=18-2
+
+## Day 5: Proportion Lock
+
+Eye gap: 90px centre to centre on a horizontal guide at y 241 with vertical guides at x 211 and 301  
+Mouth position: centred under the eyes on a guide at y 300 so it sits in the same spot on both faces  
+Angry: slanted both brows down towards the middle and turned the mouth into a small frown with the eyes unchanged  
+Surprised: curved the brows up higher above the eyes and swapped the mouth for a small round "o" with the eyes unchanged  
+Component: made the pair of eyes a single "Eyes" component and used a copy on both faces so the spacing can't change
+
+Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=52-2
